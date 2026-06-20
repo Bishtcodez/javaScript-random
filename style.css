@@ -1,0 +1,24 @@
+/* Reset margins and hide scrollbars */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000; /* Deep black background like the image */
+    overflow: hidden;         /* Prevents unwanted scrollbars */
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Make the canvas cover the full screen */
+#animationCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Keeps it in the background if you add HTML text later */
+    display: block; /* Removes inline element spacing issues */
+}
